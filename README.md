@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Yiğit 👋
 
-<!--
-**yigitmenekse0110/yigitmenekse0110** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Cyber Security student passionately building my foundation in Cyber Defense and Blue Team operations. I love analyzing logs, understanding network protocols, and automating security tasks.
 
-Here are some ideas to get you started:
+### 🛡️ What I'm focusing on right now:
+- 🌐 Deepening my knowledge in TCP/IP, DNS, and Network Security.
+- 🐧 Mastering Linux & Windows Event Logs.
+- 🔍 Investigating simulated attacks on TryHackMe & HackTheBox.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech & Tools I use:
+- **OS:** Linux (Kali, Ubuntu), Windows
+- **Tools:** Wireshark, Nmap, Burp Suite (Learning)
+- **Scripting:** Python, Bash
+
+### 🔗 Connect with me:
+- [LinkedIn]:(https://www.linkedin.com/in/yigit-menekse0110)]
+- TryHackMe Profile: [yigitmenekse0110](https://tryhackme.com/p/yigitmenekse0110)
