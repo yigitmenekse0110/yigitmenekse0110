@@ -13,5 +13,5 @@ I am a Cyber Security student passionately building my foundation in Cyber Defen
 - **Scripting:** Python, Bash
 
 ### 🔗 Connect with me:
-- [LinkedIn]:(https://www.linkedin.com/in/yigit-menekse0110)]
+- [LinkedIn](https://www.linkedin.com/in/yigit-menekse0110)
 - TryHackMe Profile: [yigitmenekse0110](https://tryhackme.com/p/yigitmenekse0110)
